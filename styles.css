@@ -68,3 +68,112 @@ body {
 .search-bar button:hover {
     background-color: #003060;
 }
+
+/* Sección de destinos destacados */
+.destinos-destacados {
+    padding: 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.destinos-destacados h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    color: #333;
+}
+
+.destinos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.tarjeta-destino {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(50% - 1rem); /* Dos columnas */
+    max-width: 300px;
+    padding: 1rem;
+    text-align: left;
+}
+
+.tarjeta-destino img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.tarjeta-destino h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.tarjeta-destino p {
+    margin: 0.5rem 0;
+    color: #666;
+}
+
+.tarjeta-destino button {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tarjeta-destino button:hover {
+    background-color: #0056b3;
+}
+
+/* Sección de servicios */
+.servicios {
+    padding: 2rem;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.servicios h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    color: #333;
+}
+
+.servicios-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.tarjeta-servicio {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(50% - 1rem); /* Dos columnas */
+    max-width: 300px;
+    padding: 1rem;
+    text-align: left;
+}
+
+.tarjeta-servicio img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.tarjeta-servicio h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.tarjeta-servicio p {
+    margin: 0.5rem 0;
+    color: #666;
+}
